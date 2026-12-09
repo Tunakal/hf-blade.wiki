@@ -1,0 +1,132 @@
+All settings live in `hfblade.ini` next to the game's exe. The launcher edits most of them; the rest can
+be changed by hand. Changes apply the next time the game starts. The exception is cheats, which apply to
+the running game within about a second.
+
+## The launcher
+
+`hfblade-launcher.exe` has a sidebar with these pages. Every setting has a short description under it.
+
+| Page | What you set there |
+| --- | --- |
+| **Play** | A summary of your settings, and **Save & Play** (starts the game through Steam) |
+| **Gameplay** | FPS preset (60 to 360), menu FPS, VSync in fullscreen, the timing fixes, QTE ease, kept pieces and bodies |
+| **Display** | Render size, aspect-correct FOV, HUD proportions, screen shake, supersampling |
+| **Controller** | PlayStation button icons, quick weapon switch |
+| **Photo Mode** | Turn it on or off; the main controls |
+| **Cheats** | Infinite health, fuel cells and repair items |
+| **Launcher** | Theme (Raiden blue / Jetstream Sam red), opening animation, sound |
+| **Log** | The last lines of `hfblade.log` |
+
+**Supersampling** (Display page, factor 1.78x or 2.25x) renders the game larger than the screen and
+shrinks it, for a cleaner image. It can cost a lot of fps: in one test, 2.25x on a laptop RTX 5070 Ti
+went from about 200 to 110 fps.
+
+## In game
+
+| Key | What it does |
+| --- | --- |
+| **F8** | Next FPS preset, saved to the ini |
+| **F9** | Switch between the mod's frame rate and the original 60/30 fps |
+| **F10** | [[Photo Mode]] |
+
+## [General]
+
+| Key | Default | Meaning |
+| --- | --- | --- |
+| `Enabled` | 1 | 0 turns off every patch |
+| `TargetFPS` | 120 | Gameplay frame rate, 60 to 360. Presets: 60, 90, 120, 144, 165, 240, 360 |
+| `MenuFPS` | 0 | Frame rate of scenes the game runs at 30 fps (menus and others). 0 = same as `TargetFPS`, 30 = original |
+| `TitleFPS` | 0 | Title screen cap. 0 = same as `MenuFPS` |
+| `HighFrameRate` | 1 | 0 turns off only the frame-rate patches; display patches still apply |
+| `PreciseFrameTime` | 1 | Measures frame time with a double-precision clock, so long sessions stay smooth |
+| `ToggleKey` | 120 (F9) | Key that switches to the original 60/30 fps and back. 0 = none |
+| `PresetKey` | 119 (F8) | Key for the next FPS preset. 0 = none |
+| `LogStats` | 1 | Writes fps and the frame multiplier to the log every 600 frames |
+| `LogInput` | 0 | Diagnostic: logs button press counts |
+
+Keys are Windows virtual-key codes in decimal (F8 = 119, F9 = 120, F10 = 121).
+
+## [Fixes]
+
+| Key | Default | Meaning |
+| --- | --- | --- |
+| `QteFix` | 1 | Button-mash QTEs (Sundowner's shield and others) run in real time |
+| `QteEase` | 60 | How much of the original mash-gauge drain to keep at high fps, 10 to 100%. Lower is easier |
+| `BladeModeFix` | 1 | Blade Mode slow motion and its synced animations at real-time speed |
+| `SlowMoFix` | 1 | Timed slow-downs and hit-stop last as long as at 60 fps |
+| `JumpFix` | 1 | Jumps reach the same height and distance as at 60 fps |
+| `CameraTurnFix` | 1 | The right-stick camera turns at the same speed at any frame rate |
+| `EffectTimingFix` | 0 | 1 = particles update at 60 Hz, so blood on the floor lasts as in the original. Off by default because sword trails and attack telegraphs then lag behind |
+
+## [Display]
+
+| Key | Default | Meaning |
+| --- | --- | --- |
+| `Width`, `Height` | 0, -1 | Size the game's "1920x1080" option is rendered at. `Height=-1` = your screen's resolution; `Height=0` = unchanged. Examples: 1920x1200, 2560x1080, 3440x1440, 5120x1440 |
+| `VertPlusFov` | 1 | Aspect-correct FOV: taller screens see more above and below, wider ones keep the game's Hor+ |
+| `HudAspect` | 1 | HUD and menus keep their 16:9 proportions in the centre of the screen |
+| `ScreenShake` | 100 | Camera shake from hits and explosions, in percent. 0 = none |
+| `FullscreenVSync` | 0 | 0 = the frame limiter paces the game; 1 = V-Sync at the screen's refresh rate |
+| `ButtonIcons` | 0 | 0 = Xbox (the game's own), 1 = PlayStation (drawn by HF Blade) |
+| `Supersample`, `SupersampleFactor` | 0, 225 | Supersampling on/off and its factor (178 or 225). Set them in the launcher |
+
+## [Debris]
+
+| Key | Default | Meaning |
+| --- | --- | --- |
+| `KeepLastCuts` | 2 | Pieces of your last N cuts stay on the ground, 0 to 16. 0 = original game |
+| `KeepCorpses` | 3 | Bodies of the last N killed enemies stay, 0 to 8. Covers the common cyborg soldiers and one other type so far |
+| `KeepGekko` | 0 | 1 = keep GEKKO bodies and pieces too. Off by default: they are large and cost fps |
+| `LogDebris` | 0 | Diagnostic logging |
+
+"Kill all enemies" objectives complete as soon as the last enemy is dead, even with bodies lying around.
+The target of a zandatsu still disappears as in the original game.
+
+## [PhotoMode]
+
+| Key | Default | Meaning |
+| --- | --- | --- |
+| `Enabled` | 1 | Photo mode on or off |
+| `Key` | 121 (F10) | The photo-mode key |
+| `Menu` | 1 | Show the menu when photo mode starts |
+| `SpeedCmPerSec` | 400 | Camera speed. Shift = x4, Alt = x0.25 |
+| `MouseSensitivity` | 100 | Mouse look speed in percent, 10 to 400 |
+| `MouseInvertY` | 0 | 1 = moving the mouse up looks down |
+| `SlowMotionPercent` | 25 | 5, 10, 25 or 50 |
+| `PauseAudio` | 1 | Pause sound effects, voices, ambience and music |
+| `Grid`, `Letterbox`, `HintBar` | 0, 0, 1 | Saved from the menu's View page |
+| `HideLayers` | (empty) | More HUD layers to hide, hex, comma separated. To find one, hide the HUD in photo mode and press M / N: each press hides one more layer and `hfblade.log` names it |
+
+## [WeaponSwitch]
+
+Experimental and off by default: switching right after a boss-weapon attack can crash the game.
+
+| Key | Default | Meaning |
+| --- | --- | --- |
+| `Enabled` | 0 | One button cycles the unique (heavy attack) weapon through the ones you own |
+| `PadButton` | 2 | XInput button: 2 = D-pad down, 1 = up, 4 = left, 8 = right, 64 = L3, 128 = R3 |
+| `Key` | 0 | Optional keyboard key (virtual-key code). 0 = none |
+| `QuietMs`, `SettleMs` | 300, 750 | How long Raiden must be idle before the switch |
+
+## [Cheats]
+
+All off by default. They apply to the running game within about a second, and stop at once when
+turned off. The mod never writes to your save.
+
+| Key | What it does |
+| --- | --- |
+| `InfiniteHealth` | Health is kept full. Falls and scripted deaths still kill |
+| `InfiniteFuelCells` | Fuel cells (Blade Mode and Ripper Mode energy) are kept full |
+| `InfiniteRepairItems` | Repair Units and Electrolyte packs are not used up (you need at least one) |
+
+Only tested with Raiden in the main story.
+
+## [Launcher]
+
+| Key | Default | Meaning |
+| --- | --- | --- |
+| `Theme` | (asked) | 0 = Raiden (electric blue), 1 = Jetstream Sam (red). Missing = the launcher asks on its next start |
+| `Intro` | 2 | Opening animation: 0 = off, 1 = single cut, 2 = flurry of cuts |
+| `Sound` | 1 | Cut sounds. Put your own `.mp3` or `.wav` files in a `hfblade-sounds` folder to replace the built-in ones |
+
+To use your own launcher picture, put `hfblade-launcher-art.jpg` (or `.png`) next to the launcher.

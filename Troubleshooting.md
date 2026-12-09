@@ -1,0 +1,72 @@
+## First checks
+
+- **Is the mod running?** Open `hfblade.log` in the game folder, or the launcher's **Log** page. Every
+  start writes a line per patch. If a check fails (another game version, another mod in the same
+  place), HF Blade leaves that one feature off and says so in the log, instead of breaking the game.
+- **Frame-rate problem?** Press **F9** in game to switch to the original 60 fps. If the problem goes
+  away, it comes from the high frame rate; say so when you report it.
+
+## Common problems
+
+**The game stays at 60 fps.**
+- You need a screen above 60 Hz. V-Sync must be off; this is the default, `FullscreenVSync=0`.
+- Make sure dgVoodoo or the graphics driver does not force V-Sync on.
+- In the game's settings choose **1920x1080** and **fullscreen**.
+
+**"Game exe not found" in the launcher.** The launcher must be in the game folder, next to
+`METAL GEAR RISING REVENGEANCE.exe`.
+
+**A PlayStation controller (DualSense, DualShock) does nothing.** The game reads controllers only
+through XInput, so a PlayStation pad works only through Steam Input or DS4Windows.
+- Turn on Steam Input: in Steam, right-click the game > **Properties** > **Controller** >
+  "Enable Steam Input".
+- When the controller reaches the game, `hfblade.log` shows `Controllers: XInput slots 0 connected.`
+- For PlayStation button icons in game, set **PlayStation button icons** on the launcher's Controller page.
+
+**Antivirus removed `dinput8.dll`.** Some antivirus products flag DLL mods that load into a game and
+patch its memory. This is a false positive; Kaspersky has been seen doing it.
+- Add an exclusion for the game folder.
+- Or build the mod from source (see [[Installation]]).
+
+**A QTE fails at a high frame rate.** Press **F9** to switch to 60 fps for that moment, then F9 again.
+
+**The game crashes.** Open an issue and attach `hfblade.log`. If Windows wrote a crash dump to
+`%LOCALAPPDATA%\CrashDumps` (`METAL GEAR RISING REVENGEANCE.exe.*.dmp`), attach that too: it shows
+where the crash happened.
+
+**Photo mode: the menu is in my screenshot.** Press **Tab** (controller: **Back**) to hide it before
+you take the picture. See [[Photo Mode]].
+
+## Other mods and tools
+
+- **ReShade:** works together with HF Blade. In photo mode, take screenshots with ReShade's key (PrtSc)
+  or Steam's F12.
+- **dgVoodoo 2:** works together with HF Blade. Make sure it does not force V-Sync on.
+- **[File Limit Disabler](https://www.nexusmods.com/metalgearrisingrevengeance/mods/444) (v1.2):**
+  compatible (checked statically). Save your settings in the launcher, then start the game with the
+  File Limit Disabler exe as that mod describes.
+- **[PC Fix by Steam006](https://community.pcgamingwiki.com/files/file/3197-metal-gear-rising-revengeance-pc-fix-by-steam006):**
+  not tested. Both change the frame rate and resolution; if you use both, turn off PC Fix's FPS and
+  resolution options.
+- **Linux / Steam Deck (Proton):** the mod can be built on Linux (`build.sh`, contributed by
+  guidocella). The project author has not tested it under Proton.
+
+## Known issues
+
+- **Quick weapon switch (experimental, off by default):** switching shortly after a boss-weapon attack,
+  for example with L'Étranger, can crash the game. Switch while idle, or use the weapon menu.
+- Controller rumble is shorter, because its timer counts frames.
+- Some short particles such as blood fade sooner above 60 fps. `EffectTimingFix=1` fixes that, but
+  makes sword trails lag behind.
+- PlayStation button icons: the controls screen still shows the Xbox controller drawing.
+- Photo mode slow motion: enemies keep acting while the world runs.
+- Ultrawide was tested at 2560x1080 on a 16:10 screen, not on a real ultrawide monitor.
+
+## Reporting a problem
+
+[Open an issue](https://github.com/Tunakal/hf-blade/issues/new/choose) with:
+- `hfblade.log` from the game folder;
+- your graphics card and screen resolution;
+- what you did and what happened.
+
+Ideas are welcome too; choose "Feature request".
