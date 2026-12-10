@@ -1,7 +1,8 @@
 ## First checks
 
-- **Is the mod running?** Open `hfblade.log` in the game folder, or the launcher's **Log** page. Every
-  start writes a line per patch. If a check fails (another game version, another mod in the same
+- **Is the mod running?** The launcher's **Play** page shows, next to the in-game keys, what the mod
+  reported the last time the game started. For the details open the launcher's **Log** page or
+  `hfblade.log` in the game folder. Every start writes a line per patch. If a check fails (another game version, another mod in the same
   place), HF Blade leaves that one feature off and says so in the log, instead of breaking the game.
 - **Frame-rate problem?** Press **F9** in game to switch to the original 60 fps. If the problem goes
   away, it comes from the high frame rate; say so when you report it.
@@ -15,6 +16,16 @@
 
 **"Game exe not found" in the launcher.** The launcher must be in the game folder, next to
 `METAL GEAR RISING REVENGEANCE.exe`.
+
+**"Could not save the settings".** Windows does not let the launcher write `hfblade.ini`, usually
+because the game is under Program Files or the file is read-only. Clear the file's **Read-only** box
+(right-click > Properties), or start the launcher once with right-click > **Run as administrator**.
+
+**"Last start: unknown game version, mod inactive".** HF Blade supports the current Steam version of
+the game. Other versions are left alone; open an issue with `hfblade.log`.
+
+**Steam Deck or Linux: nothing changes in game.** Set the launch options to
+`WINEDLLOVERRIDES="dinput8=n,b" %command%` (see [[Installation]]).
 
 **A PlayStation controller (DualSense, DualShock) does nothing.** The game reads controllers only
 through XInput, so a PlayStation pad works only through Steam Input or DS4Windows.

@@ -14,7 +14,7 @@ the running game within about a second.
 | **Controller** | PlayStation button icons, quick weapon switch |
 | **Photo Mode** | Turn it on or off; the main controls |
 | **Cheats** | Infinite health, fuel cells and repair items |
-| **Launcher** | Theme (Raiden blue / Jetstream Sam red), opening animation, sound |
+| **Launcher** | Theme (Raiden blue / Jetstream Sam red), language, opening animation, sound |
 | **Log** | The last lines of `hfblade.log` |
 
 **Supersampling** (Display page, factor 1.78x or 2.25x) renders the game larger than the screen and
@@ -128,5 +128,6 @@ Only tested with Raiden in the main story.
 | `Theme` | (asked) | 0 = Raiden (electric blue), 1 = Jetstream Sam (red). Missing = the launcher asks on its next start |
 | `Intro` | 2 | Opening animation: 0 = off, 1 = single cut, 2 = flurry of cuts |
 | `Sound` | 1 | Cut sounds. Put your own `.mp3` or `.wav` files in a `hfblade-sounds` folder to replace the built-in ones |
+| `Language` | auto | Launcher language: `auto` follows Windows, or `en`, `tr`, `es`, `pt-BR`, `fr`, `de`, `it`, `ru`, `pl`, `ja`, `zh-CN`. Also the globe button at the top right |
 
 To use your own launcher picture, put `hfblade-launcher-art.jpg` (or `.png`) next to the launcher.

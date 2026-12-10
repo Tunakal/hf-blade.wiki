@@ -14,13 +14,26 @@
    option at your screen's resolution, so 16:10 and ultrawide screens get a full picture without
    black bars. On a 1920x1080 screen nothing changes.
 
-To check that the mod is running, open the launcher's **Log** page after starting the game once, or
-look at `hfblade.log` in the game folder. It lists every patch that was applied.
+To check that the mod is running, start the game once, then open the launcher. Its **Play** page shows
+what the mod reported at that start: "HF Blade 0.2.2 active", or which check failed. The **Log** page
+(or `hfblade.log` in the game folder) lists every patch that was applied.
+
+## Steam Deck and Linux (Proton)
+
+Proton uses its own `dinput8.dll` unless told otherwise. In Steam, right-click the game >
+**Properties** > **General** > **Launch options**, and enter:
+
+```
+WINEDLLOVERRIDES="dinput8=n,b" %command%
+```
+
+The project author has not tested HF Blade under Proton yet. Reports are welcome.
 
 ## Update
 
 Copy the new `dinput8.dll` and `hfblade-launcher.exe` over the old ones. You can keep your
-`hfblade.ini`; new settings start at their defaults.
+`hfblade.ini`; new settings start at their defaults. If the launcher's Play page says the last start
+ran an older version, the old `dinput8.dll` is still in the game folder.
 
 - **From 0.1.2 or older:** also set `EffectTimingFix=0` under `[Fixes]`.
 - **From a version before the rename:** an older `mgr-hfr.ini` is copied to `hfblade.ini` automatically.
