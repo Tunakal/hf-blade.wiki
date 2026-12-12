@@ -11,7 +11,8 @@ remaster-like experience without touching the game's files: everything is patche
   - free camera with mouse look;
   - step one frame at a time or slow motion;
   - camera slots, grid and letterbox.
-- **PlayStation button icons**, a quick boss-weapon switch (experimental) and optional cheats.
+- **Native DualSense support:** adaptive triggers, haptics over USB and PlayStation button icons.
+- A quick boss-weapon switch (experimental) and optional cheats.
 - **A settings launcher** with a Raiden (blue) or Jetstream Sam (red) theme.
 
 **[Download the latest release](https://github.com/Tunakal/hf-blade/releases/latest)**
@@ -22,6 +23,7 @@ remaster-like experience without touching the game's files: everything is patche
 | --- | --- |
 | [[Installation]] | Install, update, uninstall, first start |
 | [[Photo Mode]] | The menu, every control, catching the right moment |
+| [[DualSense]] | Setting it up, what you feel, USB and Bluetooth |
 | [[Settings]] | Every `hfblade.ini` setting and the launcher pages |
 | [[Troubleshooting]] | Controllers, antivirus, crashes, other mods, known issues |
 

@@ -10,12 +10,13 @@
 4. Run `hfblade-launcher.exe`. On its first start it asks which theme you want (Raiden blue or
    Jetstream Sam red). Pick your settings, then press **Save & Play**. Starting the game from the
    Steam library also works, because the mod always reads the ini.
-5. In the game's graphics settings choose **1920x1080** and **fullscreen**. The mod renders that
+5. Playing with a DualSense? Turn Steam Input off for the game: see [[DualSense]].
+6. In the game's graphics settings choose **1920x1080** and **fullscreen**. The mod renders that
    option at your screen's resolution, so 16:10 and ultrawide screens get a full picture without
    black bars. On a 1920x1080 screen nothing changes.
 
 To check that the mod is running, start the game once, then open the launcher. Its **Play** page shows
-what the mod reported at that start: "HF Blade 0.2.2 active", or which check failed. The **Log** page
+what the mod reported at that start: "HF Blade 0.3.0 active", or which check failed. The **Log** page
 (or `hfblade.log` in the game folder) lists every patch that was applied.
 
 ## Steam Deck and Linux (Proton)

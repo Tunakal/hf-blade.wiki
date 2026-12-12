@@ -27,8 +27,11 @@ the game. Other versions are left alone; open an issue with `hfblade.log`.
 **Steam Deck or Linux: nothing changes in game.** Set the launch options to
 `WINEDLLOVERRIDES="dinput8=n,b" %command%` (see [[Installation]]).
 
-**A PlayStation controller (DualSense, DualShock) does nothing.** The game reads controllers only
-through XInput, so a PlayStation pad works only through Steam Input or DS4Windows.
+**The DualSense has no adaptive triggers or haptics.** Steam Input or another controller is in use, or the
+controller is on Bluetooth (no haptics there). See [[DualSense]].
+
+**A DualShock 4 does nothing.** The game reads controllers only through XInput, so a DualShock 4 works only
+through Steam Input or DS4Windows.
 - Turn on Steam Input: in Steam, right-click the game > **Properties** > **Controller** >
   "Enable Steam Input".
 - When the controller reaches the game, `hfblade.log` shows `Controllers: XInput slots 0 connected.`
@@ -66,7 +69,8 @@ you take the picture. See [[Photo Mode]].
 
 - **Quick weapon switch (experimental, off by default):** switching shortly after a boss-weapon attack,
   for example with L'Étranger, can crash the game. Switch while idle, or use the weapon menu.
-- Controller rumble is shorter, because its timer counts frames.
+- On screens that are not 16:9, the red low-health tint covers only the middle 16:9 band.
+- DualSense over Bluetooth and the DualSense Edge are not tested yet.
 - Some short particles such as blood fade sooner above 60 fps. `EffectTimingFix=1` fixes that, but
   makes sword trails lag behind.
 - PlayStation button icons: the controls screen still shows the Xbox controller drawing.

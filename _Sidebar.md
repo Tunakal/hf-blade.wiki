@@ -3,6 +3,7 @@
 - [[Home]]
 - [[Installation]]
 - [[Photo Mode]]
+- [[DualSense]]
 - [[Settings]]
 - [[Troubleshooting]]
 

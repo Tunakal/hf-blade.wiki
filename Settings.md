@@ -12,6 +12,7 @@ the running game within about a second.
 | **Gameplay** | FPS preset (60 to 360), menu FPS, VSync in fullscreen, the timing fixes, QTE ease, kept pieces and bodies |
 | **Display** | Render size, aspect-correct FOV, HUD proportions, screen shake, supersampling |
 | **Controller** | PlayStation button icons, quick weapon switch |
+| **DualSense** | Direct use, adaptive triggers, haptics, vibration strength; how it was connected in the last game |
 | **Photo Mode** | Turn it on or off; the main controls |
 | **Cheats** | Infinite health, fuel cells and repair items |
 | **Launcher** | Theme (Raiden blue / Jetstream Sam red), language, opening animation, sound |
@@ -56,6 +57,7 @@ Keys are Windows virtual-key codes in decimal (F8 = 119, F9 = 120, F10 = 121).
 | `SlowMoFix` | 1 | Timed slow-downs and hit-stop last as long as at 60 fps |
 | `JumpFix` | 1 | Jumps reach the same height and distance as at 60 fps |
 | `CameraTurnFix` | 1 | The right-stick camera turns at the same speed at any frame rate |
+| `RumbleFix` | 1 | Controller rumble lasts as long as at 60 fps, with any controller |
 | `EffectTimingFix` | 0 | 1 = particles update at 60 Hz, so blood on the floor lasts as in the original. Off by default because sword trails and attack telegraphs then lag behind |
 
 ## [Display]
@@ -67,8 +69,21 @@ Keys are Windows virtual-key codes in decimal (F8 = 119, F9 = 120, F10 = 121).
 | `HudAspect` | 1 | HUD and menus keep their 16:9 proportions in the centre of the screen |
 | `ScreenShake` | 100 | Camera shake from hits and explosions, in percent. 0 = none |
 | `FullscreenVSync` | 0 | 0 = the frame limiter paces the game; 1 = V-Sync at the screen's refresh rate |
-| `ButtonIcons` | 0 | 0 = Xbox (the game's own), 1 = PlayStation (drawn by HF Blade) |
+| `ButtonIcons` | 0 | 0 = Xbox (the game's own), 1 = PlayStation (drawn by HF Blade). A DualSense used directly gets the PlayStation icons either way |
 | `Supersample`, `SupersampleFactor` | 0, 225 | Supersampling on/off and its factor (178 or 225). Set them in the launcher |
+
+## [Controller]
+
+For a DualSense used directly, without Steam Input: see [[DualSense]].
+
+| Key | Default | Meaning |
+| --- | --- | --- |
+| `DualSense` | 1 | 1 = use a DualSense directly when no other controller is in use |
+| `AdaptiveTriggers` | 1 | Trigger effects on L2 and R2 |
+| `Haptics` | 1 | Detailed haptics, over USB only. 0 = plain rumble |
+| `HapticStrength` | 100 | Strength of haptics and rumble on the DualSense, 0 to 200% |
+| `BladeModeRumble` | 60 | How much of the game's own rumble to keep in Blade Mode on the DualSense, 0 to 100%. Cuts have their own effect |
+| `LogPad` | 0 | Diagnostic: logs every rumble request of the game |
 
 ## [Debris]
 
