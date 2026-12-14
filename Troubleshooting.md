@@ -24,6 +24,10 @@ because the game is under Program Files or the file is read-only. Clear the file
 **"Last start: unknown game version, mod inactive".** HF Blade supports the current Steam version of
 the game. Other versions are left alone; open an issue with `hfblade.log`.
 
+**The game runs in slow motion with a frame limit of 30.** Use version 0.3.1 or newer and choose 30 fps in the
+launcher instead of limiting the game from outside (SteamOS, the graphics driver). Values in between, such as
+`TargetFPS=40`, can be set in `hfblade.ini`, but are not tested.
+
 **Steam Deck or Linux: nothing changes in game.** Set the launch options to
 `WINEDLLOVERRIDES="dinput8=n,b" %command%` (see [[Installation]]).
 

@@ -9,7 +9,7 @@ the running game within about a second.
 | Page | What you set there |
 | --- | --- |
 | **Play** | A summary of your settings, and **Save & Play** (starts the game through Steam) |
-| **Gameplay** | FPS preset (60 to 360), menu FPS, VSync in fullscreen, the timing fixes, QTE ease, kept pieces and bodies |
+| **Gameplay** | FPS (30, or a preset from 60 to 360), menu FPS, VSync in fullscreen, the timing fixes, QTE ease, kept pieces and bodies |
 | **Display** | Render size, aspect-correct FOV, HUD proportions, screen shake, supersampling |
 | **Controller** | PlayStation button icons, quick weapon switch |
 | **DualSense** | Direct use, adaptive triggers, haptics, vibration strength; how it was connected in the last game |
@@ -35,7 +35,7 @@ went from about 200 to 110 fps.
 | Key | Default | Meaning |
 | --- | --- | --- |
 | `Enabled` | 1 | 0 turns off every patch |
-| `TargetFPS` | 120 | Gameplay frame rate, 60 to 360. Presets: 60, 90, 120, 144, 165, 240, 360 |
+| `TargetFPS` | 120 | Gameplay frame rate, 30 to 360. Presets: 60, 90, 120, 144, 165, 240, 360. Below 60 needs version 0.3.1; F8 skips 30 |
 | `MenuFPS` | 0 | Frame rate of scenes the game runs at 30 fps (menus and others). 0 = same as `TargetFPS`, 30 = original |
 | `TitleFPS` | 0 | Title screen cap. 0 = same as `MenuFPS` |
 | `HighFrameRate` | 1 | 0 turns off only the frame-rate patches; display patches still apply |

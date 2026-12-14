@@ -1,7 +1,7 @@
 **HF Blade** is an open-source mod for *METAL GEAR RISING: REVENGEANCE* (PC, Steam). It aims for a
 remaster-like experience without touching the game's files: everything is patched in memory.
 
-- **High frame rate, 60 to 360 fps.** Gameplay, QTEs, Blade Mode, jumps, the camera and the menus keep
+- **Any frame rate from 30 to 360 fps.** Gameplay, QTEs, Blade Mode, jumps, the camera and the menus keep
   their real-time speed.
 - **16:10, wide and ultrawide** with a correct field of view and a HUD that keeps its proportions.
   Optional supersampling for a cleaner image.
