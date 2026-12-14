@@ -39,10 +39,11 @@ went from about 200 to 110 fps.
 | `MenuFPS` | 0 | Frame rate of scenes the game runs at 30 fps (menus and others). 0 = same as `TargetFPS`, 30 = original |
 | `TitleFPS` | 0 | Title screen cap. 0 = same as `MenuFPS` |
 | `HighFrameRate` | 1 | 0 turns off only the frame-rate patches; display patches still apply |
+| `EyeAdaptFix` | 1 | Automatic brightness adapts at its 60 fps speed and no longer makes the game wait for the graphics card every frame. A large fps gain with dgVoodoo. 0 = as in the game. Since 0.3.2 |
 | `PreciseFrameTime` | 1 | Measures frame time with a double-precision clock, so long sessions stay smooth |
 | `ToggleKey` | 120 (F9) | Key that switches to the original 60/30 fps and back. 0 = none |
 | `PresetKey` | 119 (F8) | Key for the next FPS preset. 0 = none |
-| `LogStats` | 1 | Writes fps and the frame multiplier to the log every 600 frames |
+| `LogStats` | 1 | Writes fps, the frame multiplier and frame times to the log every 600 frames. 2 = also counts slow motion and some QTEs separately |
 | `LogInput` | 0 | Diagnostic: logs button press counts |
 
 Keys are Windows virtual-key codes in decimal (F8 = 119, F9 = 120, F10 = 121).
@@ -84,6 +85,7 @@ For a DualSense used directly, without Steam Input: see [[DualSense]].
 | `HapticStrength` | 100 | Strength of haptics and rumble on the DualSense, 0 to 200% |
 | `BladeModeRumble` | 60 | How much of the game's own rumble to keep in Blade Mode on the DualSense, 0 to 100%. Cuts have their own effect |
 | `LogPad` | 0 | Diagnostic: logs every rumble request of the game |
+| `PollEmptySlots` | 0 | 1 = asks empty controller slots every frame, as the game does. 0 = once a second, which saves about 0.1 ms per slot and frame |
 
 ## [Debris]
 

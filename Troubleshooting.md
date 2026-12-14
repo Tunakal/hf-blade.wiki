@@ -59,7 +59,8 @@ you take the picture. See [[Photo Mode]].
 
 - **ReShade:** works together with HF Blade. In photo mode, take screenshots with ReShade's key (PrtSc)
   or Steam's F12.
-- **dgVoodoo 2:** works together with HF Blade. Make sure it does not force V-Sync on.
+- **dgVoodoo 2:** works together with HF Blade. Make sure it does not force V-Sync on. Use version 0.3.2 or newer:
+  before, the game's automatic brightness cost a lot of fps with dgVoodoo.
 - **[File Limit Disabler](https://www.nexusmods.com/metalgearrisingrevengeance/mods/444) (v1.2):**
   compatible (checked statically). Save your settings in the launcher, then start the game with the
   File Limit Disabler exe as that mod describes.
