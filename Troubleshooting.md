@@ -72,8 +72,9 @@ you take the picture. See [[Photo Mode]].
 
 ## Known issues
 
-- **Quick weapon switch (experimental, off by default):** switching shortly after a boss-weapon attack,
-  for example with L'Étranger, can crash the game. Switch while idle, or use the weapon menu.
+- **Quick weapon switch (experimental, off by default):** before 0.3.4, switching shortly after a boss-weapon
+  attack (for example with L'Étranger) could crash the game; 0.3.4 fixes it. If it still happens, set `Debug=1`
+  under `[WeaponSwitch]` and send `hfblade.log`.
 - On screens that are not 16:9, the red low-health tint covers only the middle 16:9 band.
 - The DualSense Edge is not tested yet.
 - Some short particles such as blood fade sooner above 60 fps. `EffectTimingFix=1` fixes that, but

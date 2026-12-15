@@ -39,6 +39,7 @@ went from about 200 to 110 fps.
 | `MenuFPS` | 0 | Frame rate of scenes the game runs at 30 fps (menus and others). 0 = same as `TargetFPS`, 30 = original |
 | `TitleFPS` | 0 | Title screen cap. 0 = same as `MenuFPS` |
 | `HighFrameRate` | 1 | 0 turns off only the frame-rate patches; display patches still apply |
+| `SkipLogos` | 0 | 1 = skips the six start-up logos (about 24 s); the game still loads as usual. Also in the launcher (Gameplay page). Since 0.3.4 |
 | `EyeAdaptFix` | 1 | Automatic brightness adapts at its 60 fps speed and no longer makes the game wait for the graphics card every frame. A large fps gain with dgVoodoo. 0 = as in the game. Since 0.3.2 |
 | `PreciseFrameTime` | 1 | Measures frame time with a double-precision clock, so long sessions stay smooth |
 | `ToggleKey` | 120 (F9) | Key that switches to the original 60/30 fps and back. 0 = none |
@@ -59,6 +60,7 @@ Keys are Windows virtual-key codes in decimal (F8 = 119, F9 = 120, F10 = 121).
 | `JumpFix` | 1 | Jumps reach the same height and distance as at 60 fps |
 | `CameraTurnFix` | 1 | The right-stick camera turns at the same speed at any frame rate |
 | `RumbleFix` | 1 | Controller rumble lasts as long as at 60 fps, with any controller |
+| `InputWindowFix` | 1 | Stick moves such as forward, forward + attack, 360-degree spins and the attack buffers have the same time window as at 60 fps. Since 0.3.4 |
 | `EffectTimingFix` | 0 | 1 = particles update at 60 Hz, so blood on the floor lasts as in the original. Off by default because sword trails and attack telegraphs then lag behind |
 
 ## [Display]
@@ -116,7 +118,8 @@ The target of a zandatsu still disappears as in the original game.
 
 ## [WeaponSwitch]
 
-Experimental and off by default: switching right after a boss-weapon attack can crash the game.
+Experimental and off by default. Since 0.3.4 the game stands still for a moment while the new weapon loads, as in the game's own
+menu; before, switching right after a boss-weapon attack could crash the game. `Debug=1` under `[WeaponSwitch]` logs every step.
 
 | Key | Default | Meaning |
 | --- | --- | --- |
@@ -124,6 +127,9 @@ Experimental and off by default: switching right after a boss-weapon attack can 
 | `PadButton` | 2 | XInput button: 2 = D-pad down, 1 = up, 4 = left, 8 = right, 64 = L3, 128 = R3 |
 | `Key` | 0 | Optional keyboard key (virtual-key code). 0 = none |
 | `QuietMs`, `SettleMs` | 300, 750 | How long Raiden must be idle before the switch |
+| `Freeze` | 1 | Stops the world while the new weapon loads, as the game's menu does. 0 can crash the game: for tests only. Since 0.3.4 |
+| `IdleReset` | 1 | Restarts Raiden's idle after the switch, so he does not sink into the floor. Since 0.3.4 |
+| `Debug` | 0 | 1 = writes every step of the switch to `hfblade.log` (for bug reports) |
 
 ## [Cheats]
 
