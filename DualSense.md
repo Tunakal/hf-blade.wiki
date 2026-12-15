@@ -29,7 +29,7 @@ The effects assume the game's default buttons: Blade Mode on L2 and ninja run on
 
 ## USB and Bluetooth
 
-| | USB | Bluetooth (not tested yet) |
+| | USB | Bluetooth |
 | --- | --- | --- |
 | Buttons, sticks, icons | yes | yes |
 | Adaptive triggers | yes | yes |
@@ -52,10 +52,11 @@ They are on the launcher's **DualSense** page, or under `[Controller]` in `hfbla
 ## Something is missing
 
 - **Nothing special happens, or the icons are the Xbox ones.** Steam Input or another controller is in use.
+  An Xbox controller that is switched on counts too, also one paired over Bluetooth that you are not holding.
   Open the launcher's DualSense page, or look for a line that starts with `DualSense:` in `hfblade.log`.
 - **The triggers work, but the vibration is plain.** Use a USB cable. If you already do, Windows must show the
   controller as a sound output device with four channels; `hfblade.log` says so if it does not.
 - **The triggers stay stiff after a crash.** Reconnect the controller, or start the game again.
 
-Not tested yet: Bluetooth, the DualSense Edge and Linux / Proton. If you try one,
+Tested over USB and Bluetooth. Not tested yet: the DualSense Edge and Linux / Proton. If you try one,
 [tell me how it went](https://github.com/Tunakal/hf-blade/issues/new/choose) and attach `hfblade.log`.

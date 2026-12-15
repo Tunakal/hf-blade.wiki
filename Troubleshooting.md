@@ -75,7 +75,7 @@ you take the picture. See [[Photo Mode]].
 - **Quick weapon switch (experimental, off by default):** switching shortly after a boss-weapon attack,
   for example with L'Étranger, can crash the game. Switch while idle, or use the weapon menu.
 - On screens that are not 16:9, the red low-health tint covers only the middle 16:9 band.
-- DualSense over Bluetooth and the DualSense Edge are not tested yet.
+- The DualSense Edge is not tested yet.
 - Some short particles such as blood fade sooner above 60 fps. `EffectTimingFix=1` fixes that, but
   makes sword trails lag behind.
 - PlayStation button icons: the controls screen still shows the Xbox controller drawing.
