@@ -73,7 +73,8 @@ you take the picture. See [[Photo Mode]].
 ## Known issues
 
 - **Quick weapon switch (experimental, off by default):** before 0.3.4, switching shortly after a boss-weapon
-  attack (for example with L'Étranger) could crash the game; 0.3.4 fixes it. If it still happens, set `Debug=1`
+  attack (for example with L'Étranger) could crash the game; 0.3.4 fixes it. 0.3.5 fixes one more crash, when the new weapon
+  took more than 3 seconds to load. If it still happens, set `Debug=1`
   under `[WeaponSwitch]` and send `hfblade.log`.
 - On screens that are not 16:9, the red low-health tint covers only the middle 16:9 band.
 - The DualSense Edge is not tested yet.

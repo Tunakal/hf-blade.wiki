@@ -55,7 +55,7 @@ Keys are Windows virtual-key codes in decimal (F8 = 119, F9 = 120, F10 = 121).
 | --- | --- | --- |
 | `QteFix` | 1 | Button-mash QTEs (Sundowner's shield and others) run in real time |
 | `QteEase` | 60 | How much of the original mash-gauge drain to keep at high fps, 10 to 100%. Lower is easier |
-| `BladeModeFix` | 1 | Blade Mode slow motion and its synced animations at real-time speed |
+| `BladeModeFix` | 1 | Blade Mode slow motion and its synced animations at real-time speed. Since 0.3.5 also the final Armstrong QTE and his attack with the wreckage |
 | `SlowMoFix` | 1 | Timed slow-downs and hit-stop last as long as at 60 fps |
 | `JumpFix` | 1 | Jumps reach the same height and distance as at 60 fps |
 | `CameraTurnFix` | 1 | The right-stick camera turns at the same speed at any frame rate |
