@@ -48,6 +48,12 @@ patch its memory. This is a false positive; Kaspersky has been seen doing it.
 
 **A QTE fails at a high frame rate.** Press **F9** to switch to 60 fps for that moment, then F9 again.
 
+**Something moves too fast or too slowly.** Press **F9** (original 60/30 fps) to compare. If it is only wrong with the mod's
+frame rate, set `MoreTimingFix`, `EnemyDecisionFix`, `EnemyTimingFix` and `CameraFollowFix` under `[Fixes]` to 0 one at a time,
+restarting the game each time, and open an issue with the one that helps. Version 0.4.0 changed about 2,500 timers.
+
+**The next area does not load after a fight.** Fixed in 0.4.0.
+
 **The game crashes.** Open an issue and attach `hfblade.log`. If Windows wrote a crash dump to
 `%LOCALAPPDATA%\CrashDumps` (`METAL GEAR RISING REVENGEANCE.exe.*.dmp`), attach that too: it shows
 where the crash happened.
@@ -59,6 +65,9 @@ you take the picture. See [[Photo Mode]].
 
 - **ReShade:** works together with HF Blade. In photo mode, take screenshots with ReShade's key (PrtSc)
   or Steam's F12.
+- **Frouk's Mod Loader and Ultimate ASI Loader:** use version 0.4.0 or newer; before, the game stopped at start-up with
+  "No current context". Keep HF Blade as `dinput8.dll` and rename Ultimate ASI Loader to `winmm.dll`. If Alt+F2 does not open the
+  Mod Loader menu, set `GUIHotkey=129` and `GUIHotkey.Modifier=157` in `MGRModLoaderSettings.ini`.
 - **dgVoodoo 2:** works together with HF Blade. Make sure it does not force V-Sync on. Use version 0.3.2 or newer:
   before, the game's automatic brightness cost a lot of fps with dgVoodoo.
 - **[File Limit Disabler](https://www.nexusmods.com/metalgearrisingrevengeance/mods/444) (v1.2):**
@@ -76,9 +85,8 @@ you take the picture. See [[Photo Mode]].
   attack (for example with L'Étranger) could crash the game; 0.3.4 fixes it. 0.3.5 fixes one more crash, when the new weapon
   took more than 3 seconds to load. If it still happens, set `Debug=1`
   under `[WeaponSwitch]` and send `hfblade.log`.
-- On screens that are not 16:9, the red low-health tint covers only the middle 16:9 band.
 - The DualSense Edge is not tested yet.
-- Some short particles such as blood fade sooner above 60 fps. `EffectTimingFix=1` fixes that, but
+- Blood on the floor fades sooner above 60 fps. `EffectTimingFix=1` fixes that, but
   makes sword trails lag behind.
 - PlayStation button icons: the controls screen still shows the Xbox controller drawing.
 - Photo mode slow motion: enemies keep acting while the world runs.

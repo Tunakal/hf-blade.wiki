@@ -16,7 +16,7 @@
    black bars. On a 1920x1080 screen nothing changes.
 
 To check that the mod is running, start the game once, then open the launcher. Its **Play** page shows
-what the mod reported at that start: "HF Blade 0.3.2 active", or which check failed. The **Log** page
+what the mod reported at that start: "HF Blade 0.4.0 active", or which check failed. The **Log** page
 (or `hfblade.log` in the game folder) lists every patch that was applied.
 
 ## Steam Deck and Linux (Proton)

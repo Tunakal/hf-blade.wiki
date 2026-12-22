@@ -61,6 +61,10 @@ Keys are Windows virtual-key codes in decimal (F8 = 119, F9 = 120, F10 = 121).
 | `CameraTurnFix` | 1 | The right-stick camera turns at the same speed at any frame rate |
 | `RumbleFix` | 1 | Controller rumble lasts as long as at 60 fps, with any controller |
 | `InputWindowFix` | 1 | Stick moves such as forward, forward + attack, 360-degree spins and the attack buffers have the same time window as at 60 fps. Since 0.3.4 |
+| `CameraFollowFix` | 1 | The follow camera catches up with Raiden at the same speed as at 60 fps. Since 0.4.0 |
+| `EnemyTimingFix` | 1 | Timers, fades and eases of enemies, bosses, the player and the camera run in real time. Since 0.4.0 |
+| `MoreTimingFix` | 1 | The second part of those timers. 0 = only this part off, to find a fault. Needs `EnemyTimingFix=1`, except for its HUD and menu part. Since 0.4.0 |
+| `EnemyDecisionFix` | 1 | Enemies decide to attack as often per second as at 60 fps. Needs `EnemyTimingFix=1`. Since 0.4.0 |
 | `EffectTimingFix` | 0 | 1 = particles update at 60 Hz, so blood on the floor lasts as in the original. Off by default because sword trails and attack telegraphs then lag behind |
 
 ## [Display]
