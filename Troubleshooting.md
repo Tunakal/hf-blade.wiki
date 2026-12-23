@@ -49,8 +49,11 @@ patch its memory. This is a false positive; Kaspersky has been seen doing it.
 **A QTE fails at a high frame rate.** Press **F9** to switch to 60 fps for that moment, then F9 again.
 
 **Something moves too fast or too slowly.** Press **F9** (original 60/30 fps) to compare. If it is only wrong with the mod's
-frame rate, set `MoreTimingFix`, `EnemyDecisionFix`, `EnemyTimingFix` and `CameraFollowFix` under `[Fixes]` to 0 one at a time,
+frame rate, set `MoveSpeedFix`, `TurnSpeedFix`, `MoreTimingFix`, `EnemyDecisionFix`, `EnemyTimingFix` and `CameraFollowFix` under `[Fixes]` to 0 one at a time,
 restarting the game each time, and open an issue with the one that helps. Version 0.4.0 changed about 2,500 timers.
+
+**Menus or the HUD flicker.** Set `LogUiOrder=1` under `[Display]` (add the line if it is not there), play until it flickers and
+quit the game. Attach `hfblade.log` to [issue 4](https://github.com/Tunakal/hf-blade/issues/4) and set it back to 0. Needs 0.4.1.
 
 **The next area does not load after a fight.** Fixed in 0.4.0.
 

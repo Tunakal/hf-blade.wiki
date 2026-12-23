@@ -65,6 +65,10 @@ Keys are Windows virtual-key codes in decimal (F8 = 119, F9 = 120, F10 = 121).
 | `EnemyTimingFix` | 1 | Timers, fades and eases of enemies, bosses, the player and the camera run in real time. Since 0.4.0 |
 | `MoreTimingFix` | 1 | The second part of those timers. 0 = only this part off, to find a fault. Needs `EnemyTimingFix=1`, except for its HUD and menu part. Since 0.4.0 |
 | `EnemyDecisionFix` | 1 | Enemies decide to attack as often per second as at 60 fps. Needs `EnemyTimingFix=1`. Since 0.4.0 |
+| `MoveSpeedFix` | 1 | Leaps, throws, dashes and aim of enemies, bosses and Raiden go as far as at 60 fps. Needs `EnemyTimingFix=1`. Since 0.4.1 |
+| `TurnSpeedFix` | 1 | Characters turn, and homing missiles steer, as fast as at 60 fps. Needs `EnemyTimingFix=1`. Since 0.4.1 |
+| `GroundFix` | 1 | Raiden keeps his feet on uneven ground as at 60 fps. Since 0.4.1 |
+| `LogoMovieFix` | 1 | The main-menu logo never runs faster than its own 30 pictures per second. Since 0.4.1 |
 | `EffectTimingFix` | 0 | 1 = particles update at 60 Hz, so blood on the floor lasts as in the original. Off by default because sword trails and attack telegraphs then lag behind |
 
 ## [Display]
@@ -74,6 +78,7 @@ Keys are Windows virtual-key codes in decimal (F8 = 119, F9 = 120, F10 = 121).
 | `Width`, `Height` | 0, -1 | Size the game's "1920x1080" option is rendered at. `Height=-1` = your screen's resolution; `Height=0` = unchanged. Examples: 1920x1200, 2560x1080, 3440x1440, 5120x1440 |
 | `VertPlusFov` | 1 | Aspect-correct FOV: taller screens see more above and below, wider ones keep the game's Hor+ |
 | `HudAspect` | 1 | HUD and menus keep their 16:9 proportions in the centre of the screen |
+| `LogUiOrder` | 0 | Diagnostic for flickering menus: logs what the menus and the HUD draw. The log grows quickly, so set it back to 0 afterwards. Since 0.4.1 |
 | `ScreenShake` | 100 | Camera shake from hits and explosions, in percent. 0 = none |
 | `FullscreenVSync` | 0 | 0 = the frame limiter paces the game; 1 = V-Sync at the screen's refresh rate |
 | `ButtonIcons` | 0 | 0 = Xbox (the game's own), 1 = PlayStation (drawn by HF Blade). A DualSense used directly gets the PlayStation icons either way |
