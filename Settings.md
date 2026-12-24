@@ -10,7 +10,8 @@ the running game within about a second.
 | --- | --- |
 | **Play** | A summary of your settings, and **Save & Play** (starts the game through Steam) |
 | **Gameplay** | FPS (30, or a preset from 60 to 360), menu FPS, VSync in fullscreen, the timing fixes, QTE ease, kept pieces and bodies |
-| **Display** | Render size, aspect-correct FOV, HUD proportions, screen shake, supersampling |
+| **Display** | Render size, aspect-correct FOV, HUD proportions, supersampling |
+| **Effects** | Film grain, Ripper Mode and Blade Mode glow, screen shake (since 0.4.3) |
 | **Controller** | PlayStation button icons, quick weapon switch |
 | **DualSense** | Direct use, adaptive triggers, haptics, vibration strength; how it was connected in the last game |
 | **Photo Mode** | Turn it on or off; the main controls |
@@ -80,6 +81,9 @@ Keys are Windows virtual-key codes in decimal (F8 = 119, F9 = 120, F10 = 121).
 | `HudAspect` | 1 | HUD and menus keep their 16:9 proportions in the centre of the screen |
 | `LogUiOrder` | 0 | Diagnostic for flickering menus: logs what the menus and the HUD draw. The log grows quickly, so set it back to 0 afterwards. Since 0.4.1 |
 | `ScreenShake` | 100 | Camera shake from hits and explosions, in percent. 0 = none |
+| `FilmGrain` | 1 | The fine noise over the whole picture. 0 = off. Since 0.4.3 |
+| `RipperGlow` | 1 | The red edges in Ripper Mode. 0 = off. Since 0.4.3 |
+| `BladeModeGlow` | 1 | The blue frame with dots in Blade Mode and slow motion. 0 = off. Since 0.4.3 |
 | `FullscreenVSync` | 0 | 0 = the frame limiter paces the game; 1 = V-Sync at the screen's refresh rate |
 | `ButtonIcons` | 0 | 0 = Xbox (the game's own), 1 = PlayStation (drawn by HF Blade). A DualSense used directly gets the PlayStation icons either way |
 | `Supersample`, `SupersampleFactor` | 0, 225 | Supersampling on/off and its factor (178 or 225). Set them in the launcher |
